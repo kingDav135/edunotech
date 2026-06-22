@@ -72,7 +72,7 @@ export default function ProgramDetails() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="rounded-3xl bg-brand-surface border border-white/5 p-8 flex flex-col justify-center">
                   <Users className="h-8 w-8 text-brand-accent mb-4" />
-                  <div className="font-display text-4xl font-bold text-white mb-1">700+</div>
+                  <div className="font-display text-4xl font-bold text-white mb-1">750+</div>
                   <div className="text-sm text-brand-muted">Students Engaged</div>
                 </div>
                 <div className="rounded-3xl bg-brand-surface border border-white/5 p-8 flex flex-col justify-center">
@@ -216,7 +216,7 @@ export default function ProgramDetails() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12">
                 <div className="flex items-center gap-2 text-white">
                   <Calendar className="h-5 w-5 text-brand-accent" />
-                  <span className="font-mono">May 8, 2026</span>
+                  <span className="font-mono">June 19, 2026</span>
                 </div>
                 <div className="hidden sm:block text-white/20">•</div>
                 <div className="flex items-center gap-2 text-white">

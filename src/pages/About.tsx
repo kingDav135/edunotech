@@ -46,7 +46,7 @@ export default function About() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row items-center gap-12">
               <div className="flex-1">
-                <h1 className="font-display text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl mb-6">
+              <h1 className="font-display text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl mb-6">
                   Building a generation that solves.
                 </h1>
                 <p className="text-xl text-brand-muted leading-relaxed">

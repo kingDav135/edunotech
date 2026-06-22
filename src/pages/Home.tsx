@@ -69,7 +69,7 @@ export default function Home() {
             {/* Impact Stats */}
             <div className="mt-24 grid grid-cols-2 gap-6 md:grid-cols-4 border-t border-white/10 pt-16">
               <div className="group p-4 rounded-xl hover:bg-white/5 transition-colors">
-                <div className="font-display text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-white mb-2">700+</div>
+                <div className="font-display text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-white mb-2">750+</div>
                 <div className="text-sm text-brand-muted font-mono uppercase tracking-wider">Students Engaged</div>
               </div>
               <div className="group p-4 rounded-xl hover:bg-white/5 transition-colors">
